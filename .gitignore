@@ -1,0 +1,5 @@
+*.log
+*.log.*
+state.json
+restarts.txt
+sunshine-watchdog.json
